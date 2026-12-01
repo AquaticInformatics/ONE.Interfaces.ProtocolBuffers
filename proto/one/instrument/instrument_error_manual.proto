@@ -1,0 +1,40 @@
+syntax = "proto3";
+
+option csharp_namespace = "ONE.Models.CSharp.Instrument";
+
+import "record_auditinfo.proto";
+
+message InstrumentErrorManual
+{
+    // Unique identifier of the manual record.
+    string id = 1;
+
+    // Instrument type this manual belongs to.
+    string instrumentTypeId = 2;
+
+    // I18N database name for the error.
+    string i18nDatabaseName = 3;
+
+    // I18N module name for the error.
+    string i18nModule = 4;
+
+    // I18N key for the error.
+    string i18nKey = 5;
+
+    // Instrument manual link
+    string instrumentManualLink = 6;
+
+    // Support article link
+    string supportArticleLink = 7;
+
+    // Culture code (e.g. en-US).
+    string culture = 8;
+
+    // Record audit information
+    RecordAuditInfo recordAuditInfo = 99;
+}
+
+message InstrumentErrorManuals
+{
+    repeated InstrumentErrorManual items = 1;
+}
