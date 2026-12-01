@@ -2,7 +2,7 @@ syntax = "proto3";
 
 option csharp_namespace = "ONE.Models.CSharp.Instrument";
 
-import "google/protobuf/timestamp.proto";
+import "record_auditinfo.proto";
 
 message InstrumentErrorManual
 {
@@ -30,17 +30,8 @@ message InstrumentErrorManual
     // Culture code (e.g. en-US).
     string culture = 8;
 
-    // Identifier of the user who created the record.
-    string createdById = 9;
-
-    // UTC timestamp when the record was created.
-    google.protobuf.Timestamp createdOn = 10;
-
-    // Identifier of the user who last modified the record.
-    string modifiedById = 11;
-
-    // UTC timestamp when the record was last modified.
-    google.protobuf.Timestamp modifiedOn = 12;
+    // Record audit information
+    RecordAuditInfo recordAuditInfo = 99;
 }
 
 message InstrumentErrorManuals

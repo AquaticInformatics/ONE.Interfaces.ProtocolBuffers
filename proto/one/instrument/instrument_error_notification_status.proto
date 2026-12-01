@@ -2,7 +2,7 @@ syntax = "proto3";
 
 option csharp_namespace = "ONE.Models.CSharp.Instrument";
 
-import "google/protobuf/timestamp.proto";
+import "jsonTicksDateTime.proto";
 import "instrument_status_metadata.proto";
 
 message InstrumentErrorNotificationStatus
@@ -16,15 +16,15 @@ message InstrumentErrorNotificationStatus
     // Collection of active errors
     StatusMetadatas errors = 3;
 
-    // Time when error was reported.
-    google.protobuf.Timestamp reportedTimeUtc = 4;
+    // Time when status was reported by the Instrument.
+    JsonTicksDateTime reportedTimeUtc = 4;
 
     // Timestamp when notification was sent.
-    google.protobuf.Timestamp notifiedAtUtc = 5;
+    JsonTicksDateTime notifiedAtUtc = 5;
 }
 
 message InstrumentErrorNotificationStatuses {
   repeated InstrumentErrorNotificationStatus items = 1;
     // UTC timestamp when this error was last included in a summary notification.
-    google.protobuf.Timestamp lastSummarySentAtUtc = 2;
+    JsonTicksDateTime lastSummarySentAtUtc = 2;
 }
