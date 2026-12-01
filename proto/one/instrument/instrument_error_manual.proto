@@ -21,8 +21,8 @@ message InstrumentErrorManual
     // I18N key for the error.
     string i18nKey = 5;
 
-    // Device manual link
-    string deviceManualLink = 6;
+    // Instrument manual link
+    string instrumentManualLink = 6;
 
     // Support article link
     string supportArticleLink = 7;
