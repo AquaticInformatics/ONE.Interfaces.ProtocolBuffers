@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option csharp_namespace ="ONE.Models.CSharp";
+ 
+enum EnumInsightsSeverity {
+    INSIGHTS_SEVERITY_VERBOSE = 0;
+    INSIGHTS_SEVERITY_INFORMATION = 1;
+    INSIGHTS_SEVERITY_WARNING = 2;
+    INSIGHTS_SEVERITY_ERROR = 3;
+    INSIGHTS_SEVERITY_CRITICAL = 4;
+}
