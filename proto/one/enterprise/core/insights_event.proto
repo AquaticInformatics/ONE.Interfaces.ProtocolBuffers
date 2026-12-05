@@ -1,0 +1,24 @@
+syntax = "proto3";
+
+import "google/protobuf/wrappers.proto";
+import "google/protobuf/field_mask.proto";
+
+import "enum_insights_severity.proto";
+
+option csharp_namespace ="ONE.Models.CSharp";
+
+message InsightsEvent {
+
+	// Insights event severity
+	EnumInsightsSeverity enumInsightsSeverity = 1;
+
+	// Insights event message
+	string message = 2;
+
+    // Insights event properties
+    map<string, string> properties = 3;
+}
+
+message InsightsEvents {
+    repeated InsightsEvent items = 1;
+}
