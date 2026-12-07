@@ -1,8 +1,5 @@
 syntax = "proto3";
 
-import "google/protobuf/wrappers.proto";
-import "google/protobuf/field_mask.proto";
-
 import "enum_insights_severity.proto";
 
 option csharp_namespace ="ONE.Models.CSharp";
