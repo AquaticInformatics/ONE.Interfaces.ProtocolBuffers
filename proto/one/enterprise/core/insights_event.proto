@@ -1,0 +1,22 @@
+syntax = "proto3";
+
+import "enum_one_log_level.proto";
+import "key_value.proto";
+
+option csharp_namespace ="ONE.Models.CSharp";
+
+message InsightsEvent {
+
+	// Insights event severity
+	EnumOneLogLevel enumOneLogLevel = 1;
+
+	// Insights event message
+	string message = 2;
+
+    // Insights event properties
+    repeated KeyValue properties = 3;
+}
+
+message InsightsEvents {
+    repeated InsightsEvent items = 1;
+}
