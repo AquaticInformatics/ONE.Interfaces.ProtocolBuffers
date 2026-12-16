@@ -3,6 +3,7 @@ syntax = "proto3";
 option csharp_namespace = "ONE.Models.CSharp.Instrument";
 
 import "record_auditinfo.proto";
+import "google/protobuf/field_mask.proto";
 
 message InstrumentErrorManual
 {
@@ -29,6 +30,9 @@ message InstrumentErrorManual
 
     // Culture code (e.g. en-US).
     string culture = 8;
+
+    // updateMask to support partial updates
+    google.protobuf.FieldMask updateMask = 98;
 
     // Record audit information
     RecordAuditInfo recordAuditInfo = 99;
