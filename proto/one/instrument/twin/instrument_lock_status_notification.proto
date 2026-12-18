@@ -18,4 +18,7 @@ message InstrumentLockStatusNotification
 
 	// Time when the lock was taken over.
 	google.protobuf.Timestamp lockTakenOverAtUtc = 4;
+
+	// Indicates whether the instrument lock was acquired by a remote user.
+	bool isRemoteUser = 5;
 }
