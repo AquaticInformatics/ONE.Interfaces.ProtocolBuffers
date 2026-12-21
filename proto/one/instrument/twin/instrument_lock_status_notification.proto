@@ -2,7 +2,7 @@ syntax = "proto3";
 
 option csharp_namespace = "ONE.Models.CSharp.Instrument";
 
-import "google/protobuf/timestamp.proto";
+import "jsonTicksDateTime.proto";
 
 // Published by ONE.Instrument.Twin when the lock of an instrument is taken over by another user.
 message InstrumentLockStatusNotification
@@ -17,7 +17,7 @@ message InstrumentLockStatusNotification
 	string previousLockOwnerUserId = 3;
 
 	// Time when the lock was taken over.
-	google.protobuf.Timestamp lockTakenOverAtUtc = 4;
+	JsonTicksDateTime lockTakenOverAtUtc = 4;
 
 	// Indicates whether the instrument lock was acquired by a remote user.
 	bool isRemoteUser = 5;
