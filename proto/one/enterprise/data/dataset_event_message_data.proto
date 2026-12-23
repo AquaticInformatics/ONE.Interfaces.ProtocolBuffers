@@ -10,4 +10,8 @@ message DatasetEventMessageData{
     JsonTicksDateTime datasetFillTime = 2;
 
     string message = 3;
+
+    // Id of the report run that requested this dataset fill (scheduled reports).
+    // Empty when the fill was not triggered by a report run.
+    string reportRunId = 4;
 }
