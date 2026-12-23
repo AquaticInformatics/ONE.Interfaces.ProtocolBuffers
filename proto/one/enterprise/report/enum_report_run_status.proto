@@ -27,7 +27,10 @@ enum EnumReportRunStatus {
     // Form submitted
     REPORT_RUN_STATUS_FORM_SUBMITTED = 7;
 
+    // Dataset fill has been requested for this report run and is pending
+    REPORT_RUN_STATUS_DATASET_FILL_REQUESTED = 8;
+
     // Report render has been claimed and is in progress; further render
     // requests for this run should be ignored
-    REPORT_RUN_STATUS_RENDER_IN_PROGRESS = 8;
+    REPORT_RUN_STATUS_RENDER_IN_PROGRESS = 9;
 }
