@@ -1,7 +1,12 @@
 syntax = "proto3";
 
+import "jsonTicksDateTime.proto";
+
 option csharp_namespace ="ONE.Models.CSharp";
 
 message SignalROneHubDatasetEvent {
     string datasetTwinRefId = 1;
+
+    // Timestamp of the dataset version the fill stored. Set on Dataset_Fill_Successful only.
+    JsonTicksDateTime datasetFillTime = 2;
 }
