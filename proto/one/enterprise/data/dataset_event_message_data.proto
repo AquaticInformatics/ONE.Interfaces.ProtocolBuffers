@@ -1,5 +1,6 @@
 syntax = "proto3";
 
+import "google/protobuf/wrappers.proto";
 import "jsonTicksDateTime.proto";
 option csharp_namespace ="ONE.Models.CSharp";
 
@@ -14,4 +15,8 @@ message DatasetEventMessageData{
     // Id of the report run that requested this dataset fill (scheduled reports).
     // Empty when the fill was not triggered by a report run.
     string reportRunId = 4;
+
+    // RequestId of the dataset fill request this event answers, echoed back so the
+    // receiver can verify the event belongs to the request it sent. Null when not set.
+    google.protobuf.StringValue requestId = 5;
 }
